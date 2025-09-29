@@ -205,12 +205,12 @@ This project is developed for the Smart India Hackathon 2025 by CodeStrix team.
 - **Event**: Smart India Hackathon 2025
 - **Team**: CodeStrix
 - **Problem Statement**: AI-Driven Train Induction Planning & Scheduling for KMRL
-- **Category**: Software Development
+- **Category**: Smart Automation	
 
 ## 📞 Support
 
 For support and questions:
-- Email: support@codestrix.com
+- Email: mayank.chawla@walchandsangli.ac.in
 - GitHub Issues: Create an issue in the repository
 
 ---
