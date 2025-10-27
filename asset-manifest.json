@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/SIH_2025_TEAM_CODESTRIX/static/css/main.e7a98926.css",
+    "main.js": "/SIH_2025_TEAM_CODESTRIX/static/js/main.346bbabc.js",
+    "index.html": "/SIH_2025_TEAM_CODESTRIX/index.html",
+    "main.e7a98926.css.map": "/SIH_2025_TEAM_CODESTRIX/static/css/main.e7a98926.css.map",
+    "main.346bbabc.js.map": "/SIH_2025_TEAM_CODESTRIX/static/js/main.346bbabc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e7a98926.css",
+    "static/js/main.346bbabc.js"
+  ]
+}
